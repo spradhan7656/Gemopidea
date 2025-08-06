@@ -49,14 +49,10 @@ kotlin {
             implementation(libs.androidx.lifecycle.viewmodel)
             implementation(libs.androidx.lifecycle.runtimeCompose)
             implementation(projects.game.domain)
-
             implementation(libs.koin.compose.viewmodel)
             implementation(libs.coil)
             implementation(libs.coil.ktor)
-            implementation ("androidx.compose.material:material-icons-extended")
-
-            
-
+            implementation(libs.coil.svg)
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)

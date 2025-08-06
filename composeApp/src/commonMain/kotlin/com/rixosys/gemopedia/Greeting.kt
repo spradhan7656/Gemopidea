@@ -1,9 +1,11 @@
 package com.rixosys.gemopedia
 
-class Greeting {
-    private val platform = getPlatform()
+import androidx.compose.material.Text
+import androidx.compose.runtime.Composable
+import org.jetbrains.compose.ui.tooling.preview.Preview
 
-    fun greet(): String {
-        return "Hello, ${platform.name}!"
-    }
+@Composable
+@Preview()
+fun Greeting() {
+    Text("Hello, World12")
 }

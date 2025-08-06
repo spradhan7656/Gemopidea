@@ -23,6 +23,8 @@ object GameNavGraph : BaseNavGraph {
             composable(route = Dest.Game.route) {
                 GameScreen(modifier = modifier.fillMaxSize(), onFavoriteClicked = {
 
+                }, onSearchClicked = {
+
                 })
             }
         }

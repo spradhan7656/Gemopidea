@@ -18,11 +18,9 @@ import com.rixosys.gemopedia.navigation.GameNavGraph
 import org.jetbrains.compose.resources.painterResource
 import org.jetbrains.compose.ui.tooling.preview.Preview
 
-import gamopedia.composeapp.generated.resources.Res
-import gamopedia.composeapp.generated.resources.compose_multiplatform
 
 @Composable
-@Preview
+@Preview()
 fun App() {
     MaterialTheme {
        val navHostController = rememberNavController()
