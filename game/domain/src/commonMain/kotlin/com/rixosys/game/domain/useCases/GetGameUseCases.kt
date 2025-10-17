@@ -1,6 +1,7 @@
 package com.rixosys.game.domain.useCases
 
-import com.rixosys.game.domain.model.Game
+
+import com.rixosys.common.domain.model.Game
 import com.rixosys.game.domain.repository.GameRepository
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.IO

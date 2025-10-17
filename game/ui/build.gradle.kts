@@ -42,6 +42,7 @@ kotlin {
             implementation(compose.runtime)
             implementation(compose.foundation)
             implementation(compose.material3)
+            implementation(projects.common.domain)
 
             implementation(compose.ui)
             implementation(compose.components.resources)
@@ -53,6 +54,7 @@ kotlin {
             implementation(libs.coil)
             implementation(libs.coil.ktor)
             implementation(libs.coil.svg)
+            implementation(libs.compose.material.iconsCore)
         }
         commonTest.dependencies {
             implementation(libs.kotlin.test)

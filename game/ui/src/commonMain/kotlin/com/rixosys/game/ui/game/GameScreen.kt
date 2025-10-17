@@ -12,6 +12,11 @@ import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.filled.Favorite
+import androidx.compose.material.icons.filled.Search
+import androidx.compose.material.icons.materialIcon
+import androidx.compose.material.icons.outlined.Search
 import androidx.compose.material3.Card
 import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.material3.ExperimentalMaterial3Api
@@ -73,7 +78,7 @@ fun GameScreenContent(
 
                     IconButton(onClick = onSearchClicked) {
                         Icon(
-                            painter = painterResource(Res.drawable.search_ic),
+                            imageVector = Icons.Default.Search,
                             contentDescription = "Search",
                             modifier = Modifier.size(24.dp),
                             tint = Color.Black
@@ -81,7 +86,7 @@ fun GameScreenContent(
                     }
                     IconButton(onClick = onFavoriteClicked) {
                         Icon(
-                            painter = painterResource(Res.drawable.favorite_24),
+                            imageVector = Icons.Default.Favorite,
                             contentDescription = "Add to Favourites",
                             modifier = Modifier.size(24.dp),
                             tint = Color.Black

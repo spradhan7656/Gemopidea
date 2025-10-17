@@ -1,7 +1,8 @@
 package com.rixosys.game.data.mappers
 
+import com.rixosys.common.domain.model.Game
 import com.rixosys.coreNetwork.model.game.Result
-import com.rixosys.game.domain.model.Game
+
 
 fun List<Result>.toDomainListOfGames(): List<Game> = map{
     Game(

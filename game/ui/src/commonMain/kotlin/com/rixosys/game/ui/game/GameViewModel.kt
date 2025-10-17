@@ -2,7 +2,7 @@ package com.rixosys.game.ui.game
 
 import androidx.lifecycle.ViewModel
 import androidx.lifecycle.viewModelScope
-import com.rixosys.game.domain.model.Game
+import com.rixosys.common.domain.model.Game
 import com.rixosys.game.domain.useCases.GetGameUseCases
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.asStateFlow

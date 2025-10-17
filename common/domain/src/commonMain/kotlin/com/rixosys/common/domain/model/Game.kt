@@ -1,4 +1,4 @@
-package com.rixosys.game.domain.model
+package com.rixosys.common.domain.model
 
 data class Game(
     val id:Int,

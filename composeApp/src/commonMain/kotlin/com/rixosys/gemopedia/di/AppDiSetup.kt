@@ -9,11 +9,11 @@ import org.koin.core.context.startKoin
 
 fun initKoin(koinApplication: ((KoinApplication) -> Unit)? = null){
     startKoin {
-         modules(
-             getCoreNetworkModule(),
-             getGameDataModule(),
-             getGameUiModule(),
-             getGameDomainModule()
-         )
+        modules(
+            getCoreNetworkModule(),
+            getGameDataModule(),
+            getGameUiModule(),
+            getGameDomainModule()
+        )
     }
 }
